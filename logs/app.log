@@ -1,0 +1,766 @@
+2025-11-27 23:48:03,313 - app.routers.users - INFO - Attempting to register user: attendanceuser
+2025-11-27 23:48:03,959 - app.routers.users - INFO - Successfully registered user: attendanceuser
+2025-11-27 23:48:04,441 - app.routers.auth - INFO - Successful login for user: attendanceuser
+2025-11-27 23:48:04,444 - app.routers.attendance - INFO - Creating attendance record for user_id: 1
+2025-11-27 23:48:04,459 - app.routers.attendance - INFO - Successfully created attendance record with id: 1
+2025-11-27 23:48:04,470 - app.routers.users - INFO - Attempting to register user: attendanceuser2
+2025-11-27 23:48:05,091 - app.routers.users - INFO - Successfully registered user: attendanceuser2
+2025-11-27 23:48:05,537 - app.routers.auth - INFO - Successful login for user: attendanceuser2
+2025-11-27 23:48:05,556 - app.routers.attendance - INFO - Creating attendance record for user_id: 2
+2025-11-27 23:48:05,556 - app.routers.attendance - WARNING - Invalid geolocation coordinates for user_id: 2
+2025-11-27 23:48:05,556 - app.routers.users - INFO - Attempting to register user: attendanceuser3
+2025-11-27 23:48:06,005 - app.routers.users - INFO - Successfully registered user: attendanceuser3
+2025-11-27 23:48:06,436 - app.routers.auth - INFO - Successful login for user: attendanceuser3
+2025-11-27 23:48:06,442 - app.routers.attendance - INFO - Creating attendance record for user_id: 3
+2025-11-27 23:48:06,453 - app.routers.attendance - INFO - Successfully created attendance record with id: 2
+2025-11-27 23:48:06,453 - app.routers.attendance - INFO - Fetching attendance record with id: 2
+2025-11-27 23:48:06,459 - app.routers.attendance - INFO - Returning attendance record: 2
+2025-11-27 23:48:06,465 - app.routers.users - INFO - Attempting to register user: attendanceuser4
+2025-11-27 23:48:06,919 - app.routers.users - INFO - Successfully registered user: attendanceuser4
+2025-11-27 23:48:07,339 - app.routers.auth - INFO - Successful login for user: attendanceuser4
+2025-11-27 23:48:07,339 - app.routers.attendance - INFO - Creating attendance record for user_id: 4
+2025-11-27 23:48:07,352 - app.routers.attendance - INFO - Successfully created attendance record with id: 3
+2025-11-27 23:48:07,361 - app.routers.attendance - INFO - Creating attendance record for user_id: 4
+2025-11-27 23:48:07,369 - app.routers.attendance - INFO - Successfully created attendance record with id: 4
+2025-11-27 23:48:07,376 - app.routers.attendance - INFO - Creating attendance record for user_id: 4
+2025-11-27 23:48:07,391 - app.routers.attendance - INFO - Successfully created attendance record with id: 5
+2025-11-27 23:48:07,391 - app.routers.attendance - INFO - Fetching attendance records for user_id: 4
+2025-11-27 23:48:07,394 - app.routers.attendance - INFO - Returning 3 attendance records for user: 4
+2025-11-27 23:48:07,405 - smart_presence - INFO - Home endpoint accessed
+2025-11-27 23:48:07,411 - app.routers.users - INFO - Attempting to register user: testuser
+2025-11-27 23:48:07,853 - app.routers.users - INFO - Successfully registered user: testuser
+2025-11-27 23:48:07,862 - app.routers.users - INFO - Attempting to register user: testuser2
+2025-11-27 23:48:08,303 - app.routers.users - INFO - Successfully registered user: testuser2
+2025-11-27 23:48:08,306 - app.routers.users - INFO - Attempting to register user: testuser2
+2025-11-27 23:48:08,306 - app.routers.users - WARNING - Username already registered: testuser2
+2025-11-27 23:48:08,310 - app.routers.users - INFO - Attempting to register user: testuser3
+2025-11-27 23:48:08,925 - app.routers.users - INFO - Successfully registered user: testuser3
+2025-11-27 23:48:09,350 - app.routers.auth - INFO - Successful login for user: testuser3
+2025-11-27 23:48:09,359 - app.routers.auth - WARNING - Failed login attempt for user: nonexistentuser
+2025-11-27 23:49:23,038 - app.routers.users - INFO - Attempting to register user: attendanceuser
+2025-11-27 23:49:23,054 - app.routers.users - WARNING - Username already registered: attendanceuser
+2025-11-27 23:49:23,188 - app.routers.users - INFO - Attempting to register user: attendanceuser2
+2025-11-27 23:49:23,189 - app.routers.users - WARNING - Username already registered: attendanceuser2
+2025-11-27 23:49:23,201 - app.routers.users - INFO - Attempting to register user: attendanceuser3
+2025-11-27 23:49:23,203 - app.routers.users - WARNING - Username already registered: attendanceuser3
+2025-11-27 23:49:23,214 - app.routers.users - INFO - Attempting to register user: attendanceuser4
+2025-11-27 23:49:23,217 - app.routers.users - WARNING - Username already registered: attendanceuser4
+2025-11-27 23:49:23,236 - smart_presence - INFO - Home endpoint accessed
+2025-11-27 23:49:23,241 - app.routers.users - INFO - Attempting to register user: testuser
+2025-11-27 23:49:23,243 - app.routers.users - WARNING - Username already registered: testuser
+2025-11-27 23:49:23,254 - app.routers.users - INFO - Attempting to register user: testuser2
+2025-11-27 23:49:23,255 - app.routers.users - WARNING - Username already registered: testuser2
+2025-11-27 23:49:23,269 - app.routers.users - INFO - Attempting to register user: testuser3
+2025-11-27 23:49:23,271 - app.routers.users - WARNING - Username already registered: testuser3
+2025-11-27 23:49:23,282 - app.routers.auth - WARNING - Failed login attempt for user: nonexistentuser
+2025-11-27 23:50:36,113 - app.routers.users - INFO - Attempting to register user: attendanceuser
+2025-11-27 23:50:36,133 - app.routers.users - WARNING - Username already registered: attendanceuser
+2025-11-27 23:50:36,274 - app.routers.users - INFO - Attempting to register user: attendanceuser2
+2025-11-27 23:50:36,275 - app.routers.users - WARNING - Username already registered: attendanceuser2
+2025-11-27 23:50:36,286 - app.routers.users - INFO - Attempting to register user: attendanceuser3
+2025-11-27 23:50:36,287 - app.routers.users - WARNING - Username already registered: attendanceuser3
+2025-11-27 23:50:36,298 - app.routers.users - INFO - Attempting to register user: attendanceuser4
+2025-11-27 23:50:36,299 - app.routers.users - WARNING - Username already registered: attendanceuser4
+2025-11-27 23:51:22,193 - app.routers.users - INFO - Attempting to register user: attendanceuser_c3749b46
+2025-11-27 23:51:22,193 - app.routers.users - WARNING - Invalid username format for: attendanceuser_c3749b46
+2025-11-27 23:51:22,332 - app.routers.users - INFO - Attempting to register user: attendanceuser2_ba075cce
+2025-11-27 23:51:22,332 - app.routers.users - WARNING - Invalid username format for: attendanceuser2_ba075cce
+2025-11-27 23:51:22,344 - app.routers.users - INFO - Attempting to register user: attendanceuser3_e0d3d3f8
+2025-11-27 23:51:22,345 - app.routers.users - WARNING - Invalid username format for: attendanceuser3_e0d3d3f8
+2025-11-27 23:51:22,356 - app.routers.users - INFO - Attempting to register user: attendanceuser4_5b3050fa
+2025-11-27 23:51:22,356 - app.routers.users - WARNING - Invalid username format for: attendanceuser4_5b3050fa
+2025-11-27 23:51:51,906 - app.routers.users - INFO - Attempting to register user: attuser1_n4ckc5
+2025-11-27 23:51:52,419 - app.routers.users - INFO - Successfully registered user: attuser1_n4ckc5
+2025-11-27 23:51:52,931 - app.routers.auth - INFO - Successful login for user: attuser1_n4ckc5
+2025-11-27 23:51:52,934 - app.routers.attendance - INFO - Creating attendance record for user_id: 8
+2025-11-27 23:51:52,955 - app.routers.attendance - INFO - Successfully created attendance record with id: 6
+2025-11-27 23:51:52,962 - app.routers.users - INFO - Attempting to register user: attuser2_ewuym6
+2025-11-27 23:51:53,420 - app.routers.users - INFO - Successfully registered user: attuser2_ewuym6
+2025-11-27 23:51:53,882 - app.routers.auth - INFO - Successful login for user: attuser2_ewuym6
+2025-11-27 23:51:53,890 - app.routers.attendance - INFO - Creating attendance record for user_id: 9
+2025-11-27 23:51:53,892 - app.routers.attendance - WARNING - Invalid geolocation coordinates for user_id: 9
+2025-11-27 23:51:53,897 - app.routers.users - INFO - Attempting to register user: attuser3_srnfsr
+2025-11-27 23:51:54,352 - app.routers.users - INFO - Successfully registered user: attuser3_srnfsr
+2025-11-27 23:51:54,818 - app.routers.auth - INFO - Successful login for user: attuser3_srnfsr
+2025-11-27 23:51:54,818 - app.routers.attendance - INFO - Creating attendance record for user_id: 10
+2025-11-27 23:51:54,830 - app.routers.attendance - INFO - Successfully created attendance record with id: 7
+2025-11-27 23:51:54,837 - app.routers.attendance - INFO - Fetching attendance record with id: 7
+2025-11-27 23:51:54,840 - app.routers.attendance - INFO - Returning attendance record: 7
+2025-11-27 23:51:54,844 - app.routers.users - INFO - Attempting to register user: attuser4_5rx82l
+2025-11-27 23:51:55,315 - app.routers.users - INFO - Successfully registered user: attuser4_5rx82l
+2025-11-27 23:51:55,757 - app.routers.auth - INFO - Successful login for user: attuser4_5rx82l
+2025-11-27 23:51:55,773 - app.routers.attendance - INFO - Creating attendance record for user_id: 11
+2025-11-27 23:51:55,789 - app.routers.attendance - INFO - Successfully created attendance record with id: 8
+2025-11-27 23:51:55,792 - app.routers.attendance - INFO - Creating attendance record for user_id: 11
+2025-11-27 23:51:55,805 - app.routers.attendance - INFO - Successfully created attendance record with id: 9
+2025-11-27 23:51:55,805 - app.routers.attendance - INFO - Creating attendance record for user_id: 11
+2025-11-27 23:51:55,824 - app.routers.attendance - INFO - Successfully created attendance record with id: 10
+2025-11-27 23:51:55,827 - app.routers.attendance - INFO - Fetching attendance records for user_id: 11
+2025-11-27 23:51:55,829 - app.routers.attendance - INFO - Returning 3 attendance records for user: 11
+2025-11-27 23:53:48,385 - app.routers.users - INFO - Attempting to register user: statsuser1_ocprph
+2025-11-27 23:53:48,826 - app.routers.users - INFO - Successfully registered user: statsuser1_ocprph
+2025-11-27 23:53:49,283 - app.routers.auth - INFO - Successful login for user: statsuser1_ocprph
+2025-11-27 23:53:49,284 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,301 - app.routers.attendance - INFO - Successfully created attendance record with id: 11
+2025-11-27 23:53:49,301 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,317 - app.routers.attendance - INFO - Successfully created attendance record with id: 12
+2025-11-27 23:53:49,317 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,337 - app.routers.attendance - INFO - Successfully created attendance record with id: 13
+2025-11-27 23:53:49,337 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,349 - app.routers.attendance - INFO - Successfully created attendance record with id: 14
+2025-11-27 23:53:49,355 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,364 - app.routers.attendance - INFO - Successfully created attendance record with id: 15
+2025-11-27 23:53:49,370 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,382 - app.routers.attendance - INFO - Successfully created attendance record with id: 16
+2025-11-27 23:53:49,388 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,399 - app.routers.attendance - INFO - Successfully created attendance record with id: 17
+2025-11-27 23:53:49,403 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,419 - app.routers.attendance - INFO - Successfully created attendance record with id: 18
+2025-11-27 23:53:49,419 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,436 - app.routers.attendance - INFO - Successfully created attendance record with id: 19
+2025-11-27 23:53:49,436 - app.routers.attendance - INFO - Creating attendance record for user_id: 12
+2025-11-27 23:53:49,453 - app.routers.attendance - INFO - Successfully created attendance record with id: 20
+2025-11-27 23:53:49,459 - app.routers.attendance_stats - INFO - Generating attendance summary for last 30 days
+2025-11-27 23:53:49,460 - app.routers.attendance_stats - INFO - Generated attendance summary: total_attendance=20 present_count=11 absent_count=5 late_count=4 excused_count=0 present_percentage=55.00000000000001 absent_percentage=25.0 late_percentage=20.0 excused_percentage=0.0
+2025-11-27 23:53:49,593 - app.routers.users - INFO - Attempting to register user: statsuser2_nmxsku
+2025-11-27 23:53:50,029 - app.routers.users - INFO - Successfully registered user: statsuser2_nmxsku
+2025-11-27 23:53:50,438 - app.routers.auth - INFO - Successful login for user: statsuser2_nmxsku
+2025-11-27 23:53:50,452 - app.routers.attendance - INFO - Creating attendance record for user_id: 13
+2025-11-27 23:53:50,464 - app.routers.attendance - INFO - Successfully created attendance record with id: 21
+2025-11-27 23:53:50,469 - app.routers.attendance - INFO - Creating attendance record for user_id: 13
+2025-11-27 23:53:50,482 - app.routers.attendance - INFO - Successfully created attendance record with id: 22
+2025-11-27 23:53:50,484 - app.routers.attendance - INFO - Creating attendance record for user_id: 13
+2025-11-27 23:53:50,499 - app.routers.attendance - INFO - Successfully created attendance record with id: 23
+2025-11-27 23:53:50,499 - app.routers.attendance - INFO - Creating attendance record for user_id: 13
+2025-11-27 23:53:50,517 - app.routers.attendance - INFO - Successfully created attendance record with id: 24
+2025-11-27 23:53:50,520 - app.routers.attendance - INFO - Creating attendance record for user_id: 13
+2025-11-27 23:53:50,534 - app.routers.attendance - INFO - Successfully created attendance record with id: 25
+2025-11-27 23:53:50,536 - app.routers.attendance_stats - INFO - Generating daily attendance stats for last 30 days
+2025-11-27 23:53:50,536 - app.routers.attendance_stats - INFO - Generated 1 daily stats entries
+2025-11-27 23:53:50,541 - app.routers.users - INFO - Attempting to register user: statsuser3_s1q092
+2025-11-27 23:53:51,132 - app.routers.users - INFO - Successfully registered user: statsuser3_s1q092
+2025-11-27 23:53:51,871 - app.routers.auth - INFO - Successful login for user: statsuser3_s1q092
+2025-11-27 23:53:51,871 - app.routers.attendance - INFO - Creating attendance record for user_id: 14
+2025-11-27 23:53:51,888 - app.routers.attendance - INFO - Successfully created attendance record with id: 26
+2025-11-27 23:53:51,895 - app.routers.attendance - INFO - Creating attendance record for user_id: 14
+2025-11-27 23:53:51,904 - app.routers.attendance - INFO - Successfully created attendance record with id: 27
+2025-11-27 23:53:51,908 - app.routers.attendance - INFO - Creating attendance record for user_id: 14
+2025-11-27 23:53:51,916 - app.routers.attendance - INFO - Successfully created attendance record with id: 28
+2025-11-27 23:53:51,924 - app.routers.attendance_stats - INFO - Generating user attendance stats for last 30 days
+2025-11-27 23:53:51,936 - app.routers.attendance_stats - INFO - Generated stats for 9 users
+2025-11-27 23:53:51,936 - app.routers.users - INFO - Attempting to register user: statsuser4_qd3563
+2025-11-27 23:53:52,430 - app.routers.users - INFO - Successfully registered user: statsuser4_qd3563
+2025-11-27 23:53:53,044 - app.routers.auth - INFO - Successful login for user: statsuser4_qd3563
+2025-11-27 23:53:53,055 - app.routers.users - INFO - Attempting to register user: student1_ezdu6o
+2025-11-27 23:53:53,725 - app.routers.users - INFO - Successfully registered user: student1_ezdu6o
+2025-11-27 23:53:53,727 - app.routers.attendance - INFO - Creating attendance record for user_id: 16
+2025-11-27 23:53:53,743 - app.routers.attendance - INFO - Successfully created attendance record with id: 29
+2025-11-27 23:53:53,748 - app.routers.attendance - INFO - Creating attendance record for user_id: 16
+2025-11-27 23:53:53,761 - app.routers.attendance - INFO - Successfully created attendance record with id: 30
+2025-11-27 23:53:53,765 - app.routers.attendance_stats - INFO - Generating class attendance stats for last 30 days
+2025-11-27 23:53:53,768 - app.routers.attendance_stats - INFO - Generated stats for 0 classes
+2025-11-27 23:53:53,779 - app.routers.users - INFO - Attempting to register user: statsuser5_119dzt
+2025-11-27 23:53:54,345 - app.routers.users - INFO - Successfully registered user: statsuser5_119dzt
+2025-11-27 23:53:54,967 - app.routers.auth - INFO - Successful login for user: statsuser5_119dzt
+2025-11-27 23:53:54,967 - app.routers.users - INFO - Attempting to register user: student2_ldjfkw
+2025-11-27 23:53:55,469 - app.routers.users - INFO - Successfully registered user: student2_ldjfkw
+2025-11-27 23:53:55,470 - app.routers.attendance - INFO - Creating attendance record for user_id: 18
+2025-11-27 23:53:55,482 - app.routers.attendance - INFO - Successfully created attendance record with id: 31
+2025-11-27 23:53:55,482 - app.routers.attendance - INFO - Creating attendance record for user_id: 18
+2025-11-27 23:53:55,496 - app.routers.attendance - INFO - Successfully created attendance record with id: 32
+2025-11-27 23:53:55,496 - app.routers.attendance - INFO - Creating attendance record for user_id: 18
+2025-11-27 23:53:55,583 - app.routers.attendance - INFO - Successfully created attendance record with id: 33
+2025-11-27 23:53:55,587 - app.routers.attendance_stats - INFO - Generating comprehensive attendance report for last 30 days
+2025-11-27 23:53:55,598 - app.routers.attendance_stats - INFO - Generated comprehensive report with 1 daily entries, 11 users, 0 classes
+2025-11-27 23:54:46,083 - app.routers.users - INFO - Attempting to register user: statsuser1_fxvpal
+2025-11-27 23:54:46,635 - app.routers.users - INFO - Successfully registered user: statsuser1_fxvpal
+2025-11-27 23:54:47,144 - app.routers.auth - INFO - Successful login for user: statsuser1_fxvpal
+2025-11-27 23:54:47,144 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,174 - app.routers.attendance - INFO - Successfully created attendance record with id: 34
+2025-11-27 23:54:47,174 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,196 - app.routers.attendance - INFO - Successfully created attendance record with id: 35
+2025-11-27 23:54:47,196 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,213 - app.routers.attendance - INFO - Successfully created attendance record with id: 36
+2025-11-27 23:54:47,215 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,230 - app.routers.attendance - INFO - Successfully created attendance record with id: 37
+2025-11-27 23:54:47,233 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,245 - app.routers.attendance - INFO - Successfully created attendance record with id: 38
+2025-11-27 23:54:47,251 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,264 - app.routers.attendance - INFO - Successfully created attendance record with id: 39
+2025-11-27 23:54:47,267 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,280 - app.routers.attendance - INFO - Successfully created attendance record with id: 40
+2025-11-27 23:54:47,280 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,295 - app.routers.attendance - INFO - Successfully created attendance record with id: 41
+2025-11-27 23:54:47,298 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,314 - app.routers.attendance - INFO - Successfully created attendance record with id: 42
+2025-11-27 23:54:47,314 - app.routers.attendance - INFO - Creating attendance record for user_id: 19
+2025-11-27 23:54:47,325 - app.routers.attendance - INFO - Successfully created attendance record with id: 43
+2025-11-27 23:54:47,331 - app.routers.attendance_stats - INFO - Generating attendance summary for last 30 days
+2025-11-27 23:54:47,334 - app.routers.attendance_stats - INFO - Generated attendance summary: total_attendance=43 present_count=25 absent_count=8 late_count=7 excused_count=3 present_percentage=58.139534883720934 absent_percentage=18.6046511627907 late_percentage=16.27906976744186 excused_percentage=6.976744186046512
+2025-11-27 23:54:47,343 - app.routers.users - INFO - Attempting to register user: statsuser2_on1req
+2025-11-27 23:54:47,914 - app.routers.users - INFO - Successfully registered user: statsuser2_on1req
+2025-11-27 23:54:48,439 - app.routers.auth - INFO - Successful login for user: statsuser2_on1req
+2025-11-27 23:54:48,441 - app.routers.attendance - INFO - Creating attendance record for user_id: 20
+2025-11-27 23:54:48,457 - app.routers.attendance - INFO - Successfully created attendance record with id: 44
+2025-11-27 23:54:48,457 - app.routers.attendance - INFO - Creating attendance record for user_id: 20
+2025-11-27 23:54:48,475 - app.routers.attendance - INFO - Successfully created attendance record with id: 45
+2025-11-27 23:54:48,478 - app.routers.attendance - INFO - Creating attendance record for user_id: 20
+2025-11-27 23:54:48,491 - app.routers.attendance - INFO - Successfully created attendance record with id: 46
+2025-11-27 23:54:48,493 - app.routers.attendance - INFO - Creating attendance record for user_id: 20
+2025-11-27 23:54:48,510 - app.routers.attendance - INFO - Successfully created attendance record with id: 47
+2025-11-27 23:54:48,515 - app.routers.attendance - INFO - Creating attendance record for user_id: 20
+2025-11-27 23:54:48,529 - app.routers.attendance - INFO - Successfully created attendance record with id: 48
+2025-11-27 23:54:48,529 - app.routers.attendance_stats - INFO - Generating daily attendance stats for last 30 days
+2025-11-27 23:54:48,533 - app.routers.attendance_stats - INFO - Generated 1 daily stats entries
+2025-11-27 23:54:48,541 - app.routers.users - INFO - Attempting to register user: statsuser3_e3bkns
+2025-11-27 23:54:49,046 - app.routers.users - INFO - Successfully registered user: statsuser3_e3bkns
+2025-11-27 23:54:49,594 - app.routers.auth - INFO - Successful login for user: statsuser3_e3bkns
+2025-11-27 23:54:49,594 - app.routers.attendance - INFO - Creating attendance record for user_id: 21
+2025-11-27 23:54:49,608 - app.routers.attendance - INFO - Successfully created attendance record with id: 49
+2025-11-27 23:54:49,608 - app.routers.attendance - INFO - Creating attendance record for user_id: 21
+2025-11-27 23:54:49,628 - app.routers.attendance - INFO - Successfully created attendance record with id: 50
+2025-11-27 23:54:49,631 - app.routers.attendance - INFO - Creating attendance record for user_id: 21
+2025-11-27 23:54:49,645 - app.routers.attendance - INFO - Successfully created attendance record with id: 51
+2025-11-27 23:54:49,648 - app.routers.attendance_stats - INFO - Generating user attendance stats for last 30 days
+2025-11-27 23:54:49,666 - app.routers.attendance_stats - INFO - Generated stats for 14 users
+2025-11-27 23:54:49,673 - app.routers.users - INFO - Attempting to register user: statsuser4_it3b5d
+2025-11-27 23:54:50,170 - app.routers.users - INFO - Successfully registered user: statsuser4_it3b5d
+2025-11-27 23:54:50,620 - app.routers.auth - INFO - Successful login for user: statsuser4_it3b5d
+2025-11-27 23:54:50,641 - app.routers.users - INFO - Attempting to register user: student1_nmo856
+2025-11-27 23:54:51,110 - app.routers.users - INFO - Successfully registered user: student1_nmo856
+2025-11-27 23:54:51,110 - app.routers.users - INFO - Attempting to register user: student2_b828r4
+2025-11-27 23:54:51,586 - app.routers.users - INFO - Successfully registered user: student2_b828r4
+2025-11-27 23:54:51,586 - app.routers.attendance - INFO - Creating attendance record for user_id: 23
+2025-11-27 23:54:51,607 - app.routers.attendance - INFO - Successfully created attendance record with id: 52
+2025-11-27 23:54:51,611 - app.routers.attendance - INFO - Creating attendance record for user_id: 24
+2025-11-27 23:54:51,626 - app.routers.attendance - INFO - Successfully created attendance record with id: 53
+2025-11-27 23:54:51,628 - app.routers.attendance - INFO - Creating attendance record for user_id: 23
+2025-11-27 23:54:51,642 - app.routers.attendance - INFO - Successfully created attendance record with id: 54
+2025-11-27 23:54:51,644 - app.routers.attendance - INFO - Creating attendance record for user_id: 24
+2025-11-27 23:54:51,659 - app.routers.attendance - INFO - Successfully created attendance record with id: 55
+2025-11-27 23:54:51,662 - app.routers.attendance_stats - INFO - Generating class attendance stats for last 30 days
+2025-11-27 23:54:51,664 - app.routers.attendance_stats - INFO - Generated stats for 0 classes
+2025-11-27 23:54:51,836 - app.routers.users - INFO - Attempting to register user: statsuser5_k65f5k
+2025-11-27 23:54:52,347 - app.routers.users - INFO - Successfully registered user: statsuser5_k65f5k
+2025-11-27 23:54:52,811 - app.routers.auth - INFO - Successful login for user: statsuser5_k65f5k
+2025-11-27 23:54:52,811 - app.routers.users - INFO - Attempting to register user: student3_jw9yzv
+2025-11-27 23:54:53,294 - app.routers.users - INFO - Successfully registered user: student3_jw9yzv
+2025-11-27 23:54:53,297 - app.routers.attendance - INFO - Creating attendance record for user_id: 26
+2025-11-27 23:54:53,307 - app.routers.attendance - INFO - Successfully created attendance record with id: 56
+2025-11-27 23:54:53,307 - app.routers.attendance - INFO - Creating attendance record for user_id: 26
+2025-11-27 23:54:53,328 - app.routers.attendance - INFO - Successfully created attendance record with id: 57
+2025-11-27 23:54:53,328 - app.routers.attendance - INFO - Creating attendance record for user_id: 26
+2025-11-27 23:54:53,345 - app.routers.attendance - INFO - Successfully created attendance record with id: 58
+2025-11-27 23:54:53,349 - app.routers.attendance_stats - INFO - Generating comprehensive attendance report for last 30 days
+2025-11-27 23:54:53,364 - app.routers.attendance_stats - INFO - Generated comprehensive report with 1 daily entries, 17 users, 0 classes
+2025-11-27 23:56:02,449 - app.routers.users - INFO - Attempting to register user: statsuser1_jkz12d
+2025-11-27 23:56:03,100 - app.routers.users - INFO - Successfully registered user: statsuser1_jkz12d
+2025-11-27 23:56:04,050 - app.routers.auth - INFO - Successful login for user: statsuser1_jkz12d
+2025-11-27 23:56:04,050 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,087 - app.routers.attendance - INFO - Successfully created attendance record with id: 59
+2025-11-27 23:56:04,089 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,114 - app.routers.attendance - INFO - Successfully created attendance record with id: 60
+2025-11-27 23:56:04,121 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,141 - app.routers.attendance - INFO - Successfully created attendance record with id: 61
+2025-11-27 23:56:04,141 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,167 - app.routers.attendance - INFO - Successfully created attendance record with id: 62
+2025-11-27 23:56:04,175 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,191 - app.routers.attendance - INFO - Successfully created attendance record with id: 63
+2025-11-27 23:56:04,191 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,216 - app.routers.attendance - INFO - Successfully created attendance record with id: 64
+2025-11-27 23:56:04,222 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,242 - app.routers.attendance - INFO - Successfully created attendance record with id: 65
+2025-11-27 23:56:04,242 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,265 - app.routers.attendance - INFO - Successfully created attendance record with id: 66
+2025-11-27 23:56:04,267 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,290 - app.routers.attendance - INFO - Successfully created attendance record with id: 67
+2025-11-27 23:56:04,296 - app.routers.attendance - INFO - Creating attendance record for user_id: 27
+2025-11-27 23:56:04,316 - app.routers.attendance - INFO - Successfully created attendance record with id: 68
+2025-11-27 23:56:04,322 - app.routers.attendance_stats - INFO - Generating attendance summary for last 30 days
+2025-11-27 23:56:04,329 - app.routers.attendance_stats - INFO - Generated attendance summary: total_attendance=68 present_count=41 absent_count=10 late_count=10 excused_count=7 present_percentage=60.29411764705882 absent_percentage=14.705882352941178 late_percentage=14.705882352941178 excused_percentage=10.294117647058822
+2025-11-27 23:56:04,344 - app.routers.users - INFO - Attempting to register user: statsuser2_fcxo0j
+2025-11-27 23:56:04,874 - app.routers.users - INFO - Successfully registered user: statsuser2_fcxo0j
+2025-11-27 23:56:05,339 - app.routers.auth - INFO - Successful login for user: statsuser2_fcxo0j
+2025-11-27 23:56:05,345 - app.routers.attendance - INFO - Creating attendance record for user_id: 28
+2025-11-27 23:56:05,370 - app.routers.attendance - INFO - Successfully created attendance record with id: 69
+2025-11-27 23:56:05,370 - app.routers.attendance - INFO - Creating attendance record for user_id: 28
+2025-11-27 23:56:05,391 - app.routers.attendance - INFO - Successfully created attendance record with id: 70
+2025-11-27 23:56:05,393 - app.routers.attendance - INFO - Creating attendance record for user_id: 28
+2025-11-27 23:56:05,405 - app.routers.attendance - INFO - Successfully created attendance record with id: 71
+2025-11-27 23:56:05,408 - app.routers.attendance - INFO - Creating attendance record for user_id: 28
+2025-11-27 23:56:05,424 - app.routers.attendance - INFO - Successfully created attendance record with id: 72
+2025-11-27 23:56:05,425 - app.routers.attendance - INFO - Creating attendance record for user_id: 28
+2025-11-27 23:56:05,442 - app.routers.attendance - INFO - Successfully created attendance record with id: 73
+2025-11-27 23:56:05,442 - app.routers.attendance_stats - INFO - Generating daily attendance stats for last 30 days
+2025-11-27 23:56:05,447 - app.routers.attendance_stats - INFO - Generated 1 daily stats entries
+2025-11-27 23:56:05,456 - app.routers.users - INFO - Attempting to register user: statsuser3_cz8aiw
+2025-11-27 23:56:05,933 - app.routers.users - INFO - Successfully registered user: statsuser3_cz8aiw
+2025-11-27 23:56:06,490 - app.routers.auth - INFO - Successful login for user: statsuser3_cz8aiw
+2025-11-27 23:56:06,490 - app.routers.attendance - INFO - Creating attendance record for user_id: 29
+2025-11-27 23:56:06,515 - app.routers.attendance - INFO - Successfully created attendance record with id: 74
+2025-11-27 23:56:06,522 - app.routers.attendance - INFO - Creating attendance record for user_id: 29
+2025-11-27 23:56:06,538 - app.routers.attendance - INFO - Successfully created attendance record with id: 75
+2025-11-27 23:56:06,538 - app.routers.attendance - INFO - Creating attendance record for user_id: 29
+2025-11-27 23:56:06,561 - app.routers.attendance - INFO - Successfully created attendance record with id: 76
+2025-11-27 23:56:06,563 - app.routers.attendance_stats - INFO - Generating user attendance stats for last 30 days
+2025-11-27 23:56:06,583 - app.routers.attendance_stats - INFO - Generated stats for 20 users
+2025-11-27 23:56:06,590 - app.routers.users - INFO - Attempting to register user: statsuser4_y21vqb
+2025-11-27 23:56:07,077 - app.routers.users - INFO - Successfully registered user: statsuser4_y21vqb
+2025-11-27 23:56:07,532 - app.routers.auth - INFO - Successful login for user: statsuser4_y21vqb
+2025-11-27 23:56:07,549 - app.routers.users - INFO - Attempting to register user: student1_yeow79
+2025-11-27 23:56:08,039 - app.routers.users - INFO - Successfully registered user: student1_yeow79
+2025-11-27 23:56:08,039 - app.routers.users - INFO - Attempting to register user: student2_kie2wj
+2025-11-27 23:56:08,550 - app.routers.users - INFO - Successfully registered user: student2_kie2wj
+2025-11-27 23:56:08,550 - app.routers.attendance - INFO - Creating attendance record for user_id: 31
+2025-11-27 23:56:08,571 - app.routers.attendance - INFO - Successfully created attendance record with id: 77
+2025-11-27 23:56:08,573 - app.routers.attendance - INFO - Creating attendance record for user_id: 32
+2025-11-27 23:56:08,588 - app.routers.attendance - INFO - Successfully created attendance record with id: 78
+2025-11-27 23:56:08,588 - app.routers.attendance - INFO - Creating attendance record for user_id: 31
+2025-11-27 23:56:08,609 - app.routers.attendance - INFO - Successfully created attendance record with id: 79
+2025-11-27 23:56:08,612 - app.routers.attendance - INFO - Creating attendance record for user_id: 32
+2025-11-27 23:56:08,626 - app.routers.attendance - INFO - Successfully created attendance record with id: 80
+2025-11-27 23:56:08,628 - app.routers.attendance_stats - INFO - Generating class attendance stats for last 90 days
+2025-11-27 23:56:08,632 - app.routers.attendance_stats - INFO - Generated stats for 0 classes
+2025-11-27 23:56:08,774 - app.routers.users - INFO - Attempting to register user: statsuser5_ybrz5z
+2025-11-27 23:56:09,261 - app.routers.users - INFO - Successfully registered user: statsuser5_ybrz5z
+2025-11-27 23:56:09,741 - app.routers.auth - INFO - Successful login for user: statsuser5_ybrz5z
+2025-11-27 23:56:09,741 - app.routers.users - INFO - Attempting to register user: student3_zh7szc
+2025-11-27 23:56:10,284 - app.routers.users - INFO - Successfully registered user: student3_zh7szc
+2025-11-27 23:56:10,285 - app.routers.attendance - INFO - Creating attendance record for user_id: 34
+2025-11-27 23:56:10,305 - app.routers.attendance - INFO - Successfully created attendance record with id: 81
+2025-11-27 23:56:10,307 - app.routers.attendance - INFO - Creating attendance record for user_id: 34
+2025-11-27 23:56:10,326 - app.routers.attendance - INFO - Successfully created attendance record with id: 82
+2025-11-27 23:56:10,326 - app.routers.attendance - INFO - Creating attendance record for user_id: 34
+2025-11-27 23:56:10,348 - app.routers.attendance - INFO - Successfully created attendance record with id: 83
+2025-11-27 23:56:10,352 - app.routers.attendance_stats - INFO - Generating comprehensive attendance report for last 30 days
+2025-11-27 23:56:10,373 - app.routers.attendance_stats - INFO - Generated comprehensive report with 1 daily entries, 23 users, 0 classes
+2025-11-27 23:56:43,676 - app.routers.users - INFO - Attempting to register user: statsuser1_rq6dbh
+2025-11-27 23:56:44,970 - app.routers.users - INFO - Successfully registered user: statsuser1_rq6dbh
+2025-11-27 23:56:46,256 - app.routers.auth - INFO - Successful login for user: statsuser1_rq6dbh
+2025-11-27 23:56:46,261 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,292 - app.routers.attendance - INFO - Successfully created attendance record with id: 84
+2025-11-27 23:56:46,303 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,337 - app.routers.attendance - INFO - Successfully created attendance record with id: 85
+2025-11-27 23:56:46,344 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,370 - app.routers.attendance - INFO - Successfully created attendance record with id: 86
+2025-11-27 23:56:46,376 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,396 - app.routers.attendance - INFO - Successfully created attendance record with id: 87
+2025-11-27 23:56:46,409 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,430 - app.routers.attendance - INFO - Successfully created attendance record with id: 88
+2025-11-27 23:56:46,440 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,455 - app.routers.attendance - INFO - Successfully created attendance record with id: 89
+2025-11-27 23:56:46,463 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,487 - app.routers.attendance - INFO - Successfully created attendance record with id: 90
+2025-11-27 23:56:46,492 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,573 - app.routers.attendance - INFO - Successfully created attendance record with id: 91
+2025-11-27 23:56:46,579 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,598 - app.routers.attendance - INFO - Successfully created attendance record with id: 92
+2025-11-27 23:56:46,615 - app.routers.attendance - INFO - Creating attendance record for user_id: 35
+2025-11-27 23:56:46,645 - app.routers.attendance - INFO - Successfully created attendance record with id: 93
+2025-11-27 23:56:46,656 - app.routers.attendance_stats - INFO - Generating attendance summary for last 30 days
+2025-11-27 23:56:46,661 - app.routers.attendance_stats - INFO - Generated attendance summary: total_attendance=93 present_count=58 absent_count=11 late_count=11 excused_count=13 present_percentage=62.365591397849464 absent_percentage=11.827956989247312 late_percentage=11.827956989247312 excused_percentage=13.978494623655912
+2025-11-27 23:56:46,945 - app.routers.users - INFO - Attempting to register user: statsuser2_v4y6ds
+2025-11-27 23:56:48,794 - app.routers.users - INFO - Successfully registered user: statsuser2_v4y6ds
+2025-11-27 23:56:49,773 - app.routers.auth - INFO - Successful login for user: statsuser2_v4y6ds
+2025-11-27 23:56:49,775 - app.routers.attendance - INFO - Creating attendance record for user_id: 36
+2025-11-27 23:56:49,793 - app.routers.attendance - INFO - Successfully created attendance record with id: 94
+2025-11-27 23:56:49,801 - app.routers.attendance - INFO - Creating attendance record for user_id: 36
+2025-11-27 23:56:50,168 - app.routers.attendance - INFO - Successfully created attendance record with id: 95
+2025-11-27 23:56:50,174 - app.routers.attendance - INFO - Creating attendance record for user_id: 36
+2025-11-27 23:56:50,336 - app.routers.attendance - INFO - Successfully created attendance record with id: 96
+2025-11-27 23:56:50,341 - app.routers.attendance - INFO - Creating attendance record for user_id: 36
+2025-11-27 23:56:50,603 - app.routers.attendance - INFO - Successfully created attendance record with id: 97
+2025-11-27 23:56:50,603 - app.routers.attendance - INFO - Creating attendance record for user_id: 36
+2025-11-27 23:56:50,763 - app.routers.attendance - INFO - Successfully created attendance record with id: 98
+2025-11-27 23:56:50,771 - app.routers.attendance_stats - INFO - Generating daily attendance stats for last 30 days
+2025-11-27 23:56:50,783 - app.routers.attendance_stats - INFO - Generated 1 daily stats entries
+2025-11-27 23:56:50,804 - app.routers.users - INFO - Attempting to register user: statsuser3_gk9ja0
+2025-11-27 23:56:51,479 - app.routers.users - INFO - Successfully registered user: statsuser3_gk9ja0
+2025-11-27 23:56:52,007 - app.routers.auth - INFO - Successful login for user: statsuser3_gk9ja0
+2025-11-27 23:56:52,012 - app.routers.attendance - INFO - Creating attendance record for user_id: 37
+2025-11-27 23:56:52,029 - app.routers.attendance - INFO - Successfully created attendance record with id: 99
+2025-11-27 23:56:52,033 - app.routers.attendance - INFO - Creating attendance record for user_id: 37
+2025-11-27 23:56:52,051 - app.routers.attendance - INFO - Successfully created attendance record with id: 100
+2025-11-27 23:56:52,056 - app.routers.attendance - INFO - Creating attendance record for user_id: 37
+2025-11-27 23:56:52,074 - app.routers.attendance - INFO - Successfully created attendance record with id: 101
+2025-11-27 23:56:52,080 - app.routers.attendance_stats - INFO - Generating user attendance stats for last 30 days
+2025-11-27 23:56:52,112 - app.routers.attendance_stats - INFO - Generated stats for 26 users
+2025-11-27 23:56:52,121 - app.routers.users - INFO - Attempting to register user: statsuser4_hf9s8g
+2025-11-27 23:56:52,909 - app.routers.users - INFO - Successfully registered user: statsuser4_hf9s8g
+2025-11-27 23:56:53,604 - app.routers.auth - INFO - Successful login for user: statsuser4_hf9s8g
+2025-11-27 23:56:53,632 - app.routers.users - INFO - Attempting to register user: student1_1gfwsd
+2025-11-27 23:56:54,220 - app.routers.users - INFO - Successfully registered user: student1_1gfwsd
+2025-11-27 23:56:54,220 - app.routers.users - INFO - Attempting to register user: student2_8axloy
+2025-11-27 23:56:54,778 - app.routers.users - INFO - Successfully registered user: student2_8axloy
+2025-11-27 23:56:54,778 - app.routers.attendance - INFO - Creating attendance record for user_id: 39
+2025-11-27 23:56:54,804 - app.routers.attendance - INFO - Successfully created attendance record with id: 102
+2025-11-27 23:56:54,808 - app.routers.attendance - INFO - Creating attendance record for user_id: 40
+2025-11-27 23:56:54,827 - app.routers.attendance - INFO - Successfully created attendance record with id: 103
+2025-11-27 23:56:54,827 - app.routers.attendance - INFO - Creating attendance record for user_id: 39
+2025-11-27 23:56:54,844 - app.routers.attendance - INFO - Successfully created attendance record with id: 104
+2025-11-27 23:56:54,849 - app.routers.attendance - INFO - Creating attendance record for user_id: 40
+2025-11-27 23:56:54,867 - app.routers.attendance - INFO - Successfully created attendance record with id: 105
+2025-11-27 23:56:54,869 - app.routers.attendance_stats - INFO - Generating class attendance stats for last 90 days
+2025-11-27 23:56:54,875 - app.routers.attendance_stats - INFO - Generated stats for 1 classes
+2025-11-27 23:56:54,883 - app.routers.users - INFO - Attempting to register user: statsuser5_6kxq1r
+2025-11-27 23:56:55,465 - app.routers.users - INFO - Successfully registered user: statsuser5_6kxq1r
+2025-11-27 23:56:56,044 - app.routers.auth - INFO - Successful login for user: statsuser5_6kxq1r
+2025-11-27 23:56:56,048 - app.routers.users - INFO - Attempting to register user: student3_yi243j
+2025-11-27 23:56:56,813 - app.routers.users - INFO - Successfully registered user: student3_yi243j
+2025-11-27 23:56:56,821 - app.routers.attendance - INFO - Creating attendance record for user_id: 42
+2025-11-27 23:56:56,849 - app.routers.attendance - INFO - Successfully created attendance record with id: 106
+2025-11-27 23:56:56,857 - app.routers.attendance - INFO - Creating attendance record for user_id: 42
+2025-11-27 23:56:56,877 - app.routers.attendance - INFO - Successfully created attendance record with id: 107
+2025-11-27 23:56:56,881 - app.routers.attendance - INFO - Creating attendance record for user_id: 42
+2025-11-27 23:56:56,901 - app.routers.attendance - INFO - Successfully created attendance record with id: 108
+2025-11-27 23:56:56,907 - app.routers.attendance_stats - INFO - Generating comprehensive attendance report for last 30 days
+2025-11-27 23:56:56,980 - app.routers.attendance_stats - INFO - Generated comprehensive report with 1 daily entries, 29 users, 1 classes
+2025-11-27 23:59:42,838 - app.routers.users - INFO - Attempting to register user: teacher1_j8ww9q
+2025-11-27 23:59:43,337 - app.routers.users - INFO - Successfully registered user: teacher1_j8ww9q
+2025-11-27 23:59:43,856 - app.routers.auth - INFO - Successful login for user: teacher1_j8ww9q
+2025-11-27 23:59:43,890 - app.routers.users - INFO - Attempting to register user: student1_3z11ue
+2025-11-27 23:59:44,389 - app.routers.users - INFO - Successfully registered user: student1_3z11ue
+2025-11-27 23:59:44,897 - app.routers.auth - INFO - Successful login for user: student1_3z11ue
+2025-11-27 23:59:44,902 - app.routers.attendance - INFO - Creating attendance record for user_id: 44
+2025-11-27 23:59:44,931 - app.routers.attendance - INFO - Successfully created attendance record with id: 109
+2025-11-27 23:59:44,938 - app.routers.attendance - INFO - Fetching attendance records for class_session_id: 2
+2025-11-27 23:59:44,938 - main - ERROR - Global exception handler caught: name 'Attendance' is not defined
+2025-11-27 23:59:44,952 - main - ERROR - Traceback (most recent call last):
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 125, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 111, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 391, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 292, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2485, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 976, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\app\routers\attendance.py", line 93, in read_class_session_attendances
+    attendances = db.query(Attendance).filter(Attendance.class_session_id == class_session_id).offset(skip).limit(limit).all()
+                           ^^^^^^^^^^
+NameError: name 'Attendance' is not defined
+
+2025-11-28 00:00:32,732 - app.routers.users - INFO - Attempting to register user: teacher1_2yypl5
+2025-11-28 00:00:34,541 - app.routers.users - INFO - Successfully registered user: teacher1_2yypl5
+2025-11-28 00:00:35,779 - app.routers.auth - INFO - Successful login for user: teacher1_2yypl5
+2025-11-28 00:00:35,827 - app.routers.users - INFO - Attempting to register user: student1_wpbp03
+2025-11-28 00:00:36,841 - app.routers.users - INFO - Successfully registered user: student1_wpbp03
+2025-11-28 00:00:37,735 - app.routers.auth - INFO - Successful login for user: student1_wpbp03
+2025-11-28 00:00:37,742 - app.routers.attendance - INFO - Creating attendance record for user_id: 46
+2025-11-28 00:00:37,975 - app.routers.attendance - INFO - Successfully created attendance record with id: 110
+2025-11-28 00:00:37,981 - app.routers.attendance - INFO - Fetching attendance records for class_session_id: 3
+2025-11-28 00:00:37,991 - app.routers.attendance - INFO - Returning 1 attendance records for class session: 3
+2025-11-28 00:00:48,928 - app.routers.users - INFO - Attempting to register user: attuser1_5inzl0
+2025-11-28 00:00:49,463 - app.routers.users - INFO - Successfully registered user: attuser1_5inzl0
+2025-11-28 00:00:50,029 - app.routers.auth - INFO - Successful login for user: attuser1_5inzl0
+2025-11-28 00:00:50,034 - app.routers.attendance - INFO - Creating attendance record for user_id: 47
+2025-11-28 00:00:50,052 - app.routers.attendance - INFO - Successfully created attendance record with id: 111
+2025-11-28 00:00:50,063 - app.routers.users - INFO - Attempting to register user: attuser2_8b4wua
+2025-11-28 00:00:50,753 - app.routers.users - INFO - Successfully registered user: attuser2_8b4wua
+2025-11-28 00:00:51,354 - app.routers.auth - INFO - Successful login for user: attuser2_8b4wua
+2025-11-28 00:00:51,359 - app.routers.attendance - INFO - Creating attendance record for user_id: 48
+2025-11-28 00:00:51,359 - app.routers.attendance - WARNING - Invalid geolocation coordinates for user_id: 48
+2025-11-28 00:00:51,364 - app.routers.users - INFO - Attempting to register user: attuser3_7s7qtw
+2025-11-28 00:00:51,861 - app.routers.users - INFO - Successfully registered user: attuser3_7s7qtw
+2025-11-28 00:00:52,498 - app.routers.auth - INFO - Successful login for user: attuser3_7s7qtw
+2025-11-28 00:00:52,507 - app.routers.attendance - INFO - Creating attendance record for user_id: 49
+2025-11-28 00:00:52,523 - app.routers.attendance - INFO - Successfully created attendance record with id: 112
+2025-11-28 00:00:52,527 - app.routers.attendance - INFO - Fetching attendance record with id: 112
+2025-11-28 00:00:52,527 - app.routers.attendance - INFO - Returning attendance record: 112
+2025-11-28 00:00:52,536 - app.routers.users - INFO - Attempting to register user: attuser4_f7q63a
+2025-11-28 00:00:53,096 - app.routers.users - INFO - Successfully registered user: attuser4_f7q63a
+2025-11-28 00:00:53,623 - app.routers.auth - INFO - Successful login for user: attuser4_f7q63a
+2025-11-28 00:00:53,628 - app.routers.attendance - INFO - Creating attendance record for user_id: 50
+2025-11-28 00:00:53,644 - app.routers.attendance - INFO - Successfully created attendance record with id: 113
+2025-11-28 00:00:53,645 - app.routers.attendance - INFO - Creating attendance record for user_id: 50
+2025-11-28 00:00:53,665 - app.routers.attendance - INFO - Successfully created attendance record with id: 114
+2025-11-28 00:00:53,669 - app.routers.attendance - INFO - Creating attendance record for user_id: 50
+2025-11-28 00:00:53,685 - app.routers.attendance - INFO - Successfully created attendance record with id: 115
+2025-11-28 00:00:53,690 - app.routers.attendance - INFO - Fetching attendance records for user_id: 50
+2025-11-28 00:00:53,691 - app.routers.attendance - INFO - Returning 3 attendance records for user: 50
+2025-11-28 00:00:53,699 - app.routers.users - INFO - Attempting to register user: teacher1_ttdbpi
+2025-11-28 00:00:54,186 - app.routers.users - INFO - Successfully registered user: teacher1_ttdbpi
+2025-11-28 00:00:54,707 - app.routers.auth - INFO - Successful login for user: teacher1_ttdbpi
+2025-11-28 00:00:54,742 - app.routers.users - INFO - Attempting to register user: student1_ajnybv
+2025-11-28 00:00:55,237 - app.routers.users - INFO - Successfully registered user: student1_ajnybv
+2025-11-28 00:00:55,707 - app.routers.auth - INFO - Successful login for user: student1_ajnybv
+2025-11-28 00:00:55,711 - app.routers.attendance - INFO - Creating attendance record for user_id: 52
+2025-11-28 00:00:55,739 - app.routers.attendance - INFO - Successfully created attendance record with id: 116
+2025-11-28 00:00:55,739 - app.routers.attendance - INFO - Fetching attendance records for class_session_id: 4
+2025-11-28 00:00:55,745 - app.routers.attendance - INFO - Returning 1 attendance records for class session: 4
+2025-11-28 00:03:29,940 - app.routers.users - INFO - Attempting to register user: teacher2_f7csa7
+2025-11-28 00:03:30,492 - app.routers.users - INFO - Successfully registered user: teacher2_f7csa7
+2025-11-28 00:03:31,037 - app.routers.auth - INFO - Successful login for user: teacher2_f7csa7
+2025-11-28 00:03:31,046 - main - ERROR - Global exception handler caught: (sqlite3.OperationalError) table class_sessions has no column named center_latitude
+[SQL: INSERT INTO class_sessions (name, description, teacher_id, start_time, end_time, location, created_at, center_latitude, center_longitude, max_radius_km) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Geolocation Class', 'Class with geolocation validation', 53, '2025-11-27 18:03:31.039098', '2025-11-27 19:03:31.039098', 'Central Park', '2025-11-27 17:03:31.046772', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-28 00:03:31,070 - main - ERROR - Traceback (most recent call last):
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table class_sessions has no column named center_latitude
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 125, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 111, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 391, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 292, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2485, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 976, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\app\routers\class_sessions.py", line 30, in create_class_session
+    db.commit()
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table class_sessions has no column named center_latitude
+[SQL: INSERT INTO class_sessions (name, description, teacher_id, start_time, end_time, location, created_at, center_latitude, center_longitude, max_radius_km) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Geolocation Class', 'Class with geolocation validation', 53, '2025-11-27 18:03:31.039098', '2025-11-27 19:03:31.039098', 'Central Park', '2025-11-27 17:03:31.046772', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+2025-11-28 00:04:28,519 - app.routers.users - INFO - Attempting to register user: teacher2_gzsv2q
+2025-11-28 00:04:29,276 - app.routers.users - INFO - Successfully registered user: teacher2_gzsv2q
+2025-11-28 00:04:29,836 - app.routers.auth - INFO - Successful login for user: teacher2_gzsv2q
+2025-11-28 00:04:29,840 - main - ERROR - Global exception handler caught: (sqlite3.OperationalError) table class_sessions has no column named center_latitude
+[SQL: INSERT INTO class_sessions (name, description, teacher_id, start_time, end_time, location, created_at, center_latitude, center_longitude, max_radius_km) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Geolocation Class', 'Class with geolocation validation', 54, '2025-11-27 18:04:29.839188', '2025-11-27 19:04:29.839188', 'Central Park', '2025-11-27 17:04:29.840893', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-11-28 00:04:29,872 - main - ERROR - Traceback (most recent call last):
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: table class_sessions has no column named center_latitude
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\cors.py", line 85, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 125, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 111, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 391, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\fastapi\routing.py", line 292, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\to_thread.py", line 56, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2485, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 976, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\app\routers\class_sessions.py", line 30, in create_class_session
+    db.commit()
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+  File "<string>", line 2, in commit
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+  File "<string>", line 2, in _prepare_impl
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+             ^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+           ^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+          ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Project_Flutter\Qoder\smart-presence\backend-smart-presence\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 951, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) table class_sessions has no column named center_latitude
+[SQL: INSERT INTO class_sessions (name, description, teacher_id, start_time, end_time, location, created_at, center_latitude, center_longitude, max_radius_km) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)]
+[parameters: ('Geolocation Class', 'Class with geolocation validation', 54, '2025-11-27 18:04:29.839188', '2025-11-27 19:04:29.839188', 'Central Park', '2025-11-27 17:04:29.840893', None, None, None)]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+

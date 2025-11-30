@@ -1,7 +1,8 @@
-from sqlalchemy import Column, Integer, String, Boolean
+from sqlalchemy import Column, Integer, String, Boolean, DateTime, LargeBinary
 from sqlalchemy.orm import relationship, backref
 from pydantic import BaseModel
 from typing import Optional
+from datetime import datetime
 from app.core.database import Base
 
 class User(Base):
@@ -15,8 +16,13 @@ class User(Base):
     role = Column(String)  # "student" or "teacher"
     disabled = Column(Boolean, default=False)
     
-    # Relationship - using string reference to avoid circular imports
-    # attendances relationship will be defined in attendance.py
+    # Email verification fields
+    is_verified = Column(Boolean, default=False)
+    verification_token = Column(String, nullable=True)
+    verified_at = Column(DateTime, nullable=True)
+    
+    # AI Face recognition fields
+    face_encoding = Column(LargeBinary, nullable=True)  # Store face encoding as binary data
 
 class UserBase(BaseModel):
     username: str
@@ -30,11 +36,17 @@ class UserCreate(UserBase):
 class UserUpdate(UserBase):
     password: Optional[str] = None
     disabled: Optional[bool] = None
+    is_verified: Optional[bool] = None
+    verified_at: Optional[datetime] = None
+    face_encoding: Optional[bytes] = None
 
 class UserInDB(UserBase):
     id: int
     hashed_password: str
     disabled: bool
+    is_verified: bool
+    verified_at: Optional[datetime] = None
+    face_encoding: Optional[bytes] = None
 
     class Config:
         from_attributes = True
@@ -42,6 +54,8 @@ class UserInDB(UserBase):
 class UserResponse(UserBase):
     id: int
     disabled: bool
+    is_verified: bool
+    face_encoding: Optional[bytes] = None
 
     class Config:
         from_attributes = True

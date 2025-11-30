@@ -67,6 +67,9 @@ def get_attendances(db: Session, skip: int = 0, limit: int = 100):
 def get_attendances_by_user(db: Session, user_id: int, skip: int = 0, limit: int = 100):
     return db.query(Attendance).filter(Attendance.user_id == user_id).offset(skip).limit(limit).all()
 
+def get_attendances_by_class_session(db: Session, class_session_id: int, skip: int = 0, limit: int = 100):
+    return db.query(Attendance).filter(Attendance.class_session_id == class_session_id).offset(skip).limit(limit).all()
+
 def create_attendance(db: Session, attendance: AttendanceCreate):
     db_attendance = Attendance(**attendance.dict())
     db.add(db_attendance)
